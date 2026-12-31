@@ -1,5 +1,16 @@
 # synthetic-public-sector-ticket-classifier
 
+## Rules Versus Model Comparison
+
+The comparison CLI evaluates fixed phrase rules and a saved local model on the same synthetic tickets:
+
+```bash
+python -m ticket_classifier.compare_baselines --model-dir output/public-sector-ticket-classifier-v1 --test data/test.jsonl --output-dir output/comparison-original
+python -m ticket_classifier.compare_baselines --model-dir output/public-sector-ticket-classifier-v1 --test data/challenge.jsonl --output-dir output/comparison-challenge
+```
+
+See [comparison interpretation](docs/rules-vs-model.md) and [PR review and approval](docs/pull-request-process.md).
+
 Safe, synthetic public-sector helpdesk ticket classification with Hugging Face Transformers.
 
 All examples in this repository are synthetic. Do not add real client data, employee data, credentials, internal URLs, access tokens, logs, IP addresses, or regulated information.

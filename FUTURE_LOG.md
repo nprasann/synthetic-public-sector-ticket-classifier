@@ -1,5 +1,13 @@
 # Future Log
 
+## Rules Baseline Follow Up
+
+- Added rules and local model comparison, with 12 synthetic development challenge cases.
+- Reports include manual-review coverage, metrics, row-level predictions and dataset/model hashes.
+- Preserved the newer model package and dependency pins already on main.
+- Added offline unit-test CI, a PR template and administrator approval setup guidance.
+- No model retraining, real queue integration or Hub publishing is included.
+
 This log captures repository intent and setup notes for future maintenance.
 
 ## 2026-05-15
