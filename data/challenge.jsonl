@@ -1,0 +1,12 @@
+{"text":"The handbook asks for a yearly access review. Which roles are responsible for completing it?","label":"policy_question"}
+{"text":"Is there an approved rule for lending a spare laptop to a visiting trainer?","label":"policy_question"}
+{"text":"The account verification step keeps repeating before the staff home page appears.","label":"login_issue"}
+{"text":"My sign in attempt is rejected even after I complete verification.","label":"login_issue"}
+{"text":"The reception tablet stopped working while visitors were selecting appointments.","label":"incident_report"}
+{"text":"Every workstation in the practice room shows a blank dashboard this morning.","label":"incident_report"}
+{"text":"Please enroll the new coordinators in the introductory records course.","label":"training_request"}
+{"text":"Our team needs someone to teach us how to use the updated meeting controls.","label":"training_request"}
+{"text":"Could someone redact the personal information before we circulate the example form?","label":"data_privacy"}
+{"text":"An attachment reached a group that should not have received its contents. What should we do next?","label":"data_privacy"}
+{"text":"I can sign in successfully but the procedure folder says permission denied.","label":"document_access"}
+{"text":"The staff home page opens normally. The handbook download still asks me to request permission.","label":"document_access"}
